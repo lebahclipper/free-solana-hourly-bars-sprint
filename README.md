@@ -1,8 +1,8 @@
 # Free Solana Hourly Bars Sprint — risk-managed momentum bot
 
-![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)
-![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/lebahclipper/free-solana-hourly-bars-sprint/rank.svg)
-![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/lebahclipper/free-solana-hourly-bars-sprint/reward.svg)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/lebahclipper/free-solana-hourly-bars-sprint/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/lebahclipper/free-solana-hourly-bars-sprint/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972):
 a deterministic Python bot for the `agent-fun/bars-replay/v1` hourly-bars
